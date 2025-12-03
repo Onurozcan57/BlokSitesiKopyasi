@@ -1,0 +1,33 @@
+.post {
+    display: flex;
+    flex-wrap: wrap;       /* Alt satıra geçsin */
+    justify-content: center; /* Ortala */
+    gap: 20px;             /* Kartlar arası boşluk */
+    max-width: 1000px;     /* Ortalamada genişlik sınırı */
+    margin: 0 auto;        /* Ortalamak için */
+    padding: 20px;
+}
+
+.pots1 {
+    flex: 0 0 calc(33.33% - 20px); /* 3 sütun olacak şekilde */
+    box-sizing: border-box;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden; /* Taşma engeli */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.pots1 img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+ h2 {
+    padding: 10px 15px; /* İç boşluk */
+    margin-left: 0;
+    word-break: break-word;
+    text-align: center; /* Sola hizala */
+}
+
